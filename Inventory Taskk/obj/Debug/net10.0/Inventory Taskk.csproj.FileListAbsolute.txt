@@ -1,0 +1,14 @@
+C:\Users\Lale\source\repos\Inventory Taskk\bin\Debug\net10.0\Inventory Taskk.exe
+C:\Users\Lale\source\repos\Inventory Taskk\bin\Debug\net10.0\Inventory Taskk.deps.json
+C:\Users\Lale\source\repos\Inventory Taskk\bin\Debug\net10.0\Inventory Taskk.runtimeconfig.json
+C:\Users\Lale\source\repos\Inventory Taskk\bin\Debug\net10.0\Inventory Taskk.dll
+C:\Users\Lale\source\repos\Inventory Taskk\bin\Debug\net10.0\Inventory Taskk.pdb
+C:\Users\Lale\source\repos\Inventory Taskk\obj\Debug\net10.0\Inventory Taskk.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Lale\source\repos\Inventory Taskk\obj\Debug\net10.0\Inventory Taskk.AssemblyInfoInputs.cache
+C:\Users\Lale\source\repos\Inventory Taskk\obj\Debug\net10.0\Inventory Taskk.AssemblyInfo.cs
+C:\Users\Lale\source\repos\Inventory Taskk\obj\Debug\net10.0\Inventory Taskk.csproj.CoreCompileInputs.cache
+C:\Users\Lale\source\repos\Inventory Taskk\obj\Debug\net10.0\Inventory Taskk.dll
+C:\Users\Lale\source\repos\Inventory Taskk\obj\Debug\net10.0\refint\Inventory Taskk.dll
+C:\Users\Lale\source\repos\Inventory Taskk\obj\Debug\net10.0\Inventory Taskk.pdb
+C:\Users\Lale\source\repos\Inventory Taskk\obj\Debug\net10.0\Inventory Taskk.genruntimeconfig.cache
+C:\Users\Lale\source\repos\Inventory Taskk\obj\Debug\net10.0\ref\Inventory Taskk.dll
